@@ -44,7 +44,7 @@
 				($s['image_size'] == 'full' ? $c['image_override']['url'] : $c['image_override']['sizes'][$s['image_size']]) :
 				get_the_post_thumbnail_url(null, $s['image_size'])) ?>"
 			data-src="<?= esc_attr($c['video']['upload']['url']) ?>"
-			type="<?= esc_attr($c['video']['mime_type']) ?>">
+			type="<?= esc_attr($c['video']['mime_type'] ?? '') ?>">
 			<source
 				src="<?= esc_attr($c['video']['upload']['sizes']['small']) ?>"
 				type="<?= esc_attr($c['video']['upload']['mime_type']) ?>">

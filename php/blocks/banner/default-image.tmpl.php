@@ -42,7 +42,7 @@
 			loop muted playsinline autoplay
 			poster="<?= esc_url($c['image']['sizes']['medium'] ?? '') ?>"
 			data-src="<?= esc_attr($c['video']['upload']['url']) ?>"
-			type="<?= esc_attr($c['video']['mime_type']) ?>">
+			type="<?= esc_attr($c['video']['mime_type'] ?? '') ?>">
 			<source
 				src="<?= esc_attr($c['video']['upload']['url']) ?>"
 				type="<?= esc_attr($c['video']['upload']['mime_type']) ?>"/>
