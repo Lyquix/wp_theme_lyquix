@@ -215,7 +215,7 @@ function enqueue_scripts() {
 				if (file_exists(ABSPATH . $jsurl)) {
 					$scripts[] = [
 						'url' => $jsurl,
-						'version' => date("YmdHis", filemtime(get_home_path() . $jsurl)),
+						'version' => date("YmdHis", filemtime(ABSPATH . $jsurl)),
 						'handle' => base_convert(crc32($jsurl), 16, 36)
 					];
 				}

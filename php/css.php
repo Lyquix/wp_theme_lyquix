@@ -132,7 +132,7 @@ function get_stylesheets() {
 					$stylesheets[] = [
 						'handle' => base_convert(crc32($css_url), 16, 36),
 						'url' => abs_url($css_url, get_site_url()),
-						'version' => date("YmdHis", filemtime(get_home_path() . $css_url))
+						'version' => date("YmdHis", filemtime(ABSPATH . $css_url))
 					];
 				}
 			}
