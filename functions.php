@@ -29,9 +29,6 @@
 //	- blocks, use /php/custom/blocks.php
 //	- site option pages, use /php/custom/options.php
 
-// Do not allow browsers to cache WordPress pages
-nocache_headers();
-
 // Utility Functions
 require_once get_template_directory() . '/php/util.php';
 
