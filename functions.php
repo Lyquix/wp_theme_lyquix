@@ -10,9 +10,6 @@
  * @link        https://github.com/Lyquix/wp_theme_lyquix
  */
 
-// Do not allow browsers to cache WordPress pages
-nocache_headers();
-
 // Remove comments
 if (get_theme_mod('feat_disable_comments', '1') === '1') {
 	require_once get_template_directory() . '/php/comments.php';
