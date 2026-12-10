@@ -136,7 +136,6 @@ if(!file_exists($tmpl_path . '/dist/' . $scripts_filename)) {
 			curl_setopt($curl, CURLOPT_URL, $script['url']);
 			curl_setopt($curl, CURLOPT_RETURNTRANSFER, 1);
 			$scripts_data .= curl_exec($curl) . "\n";
-			curl_close($curl);
 		}
 	}
 	// Save file
