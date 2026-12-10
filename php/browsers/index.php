@@ -193,9 +193,6 @@ function get_browser_version($browser) {
 	// Get response
 	$res = curl_exec($curl);
 
-	// Close connection
-	curl_close($curl);
-
 	// Decode response
 	$res = json_decode((string) $res, true);
 

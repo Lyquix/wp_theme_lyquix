@@ -1455,7 +1455,7 @@ function get_options($s)
                 $options = $new_options;
                 break;
 
-            case 'none';
+            case 'none':
                 break;
         }
 
