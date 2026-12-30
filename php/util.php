@@ -368,6 +368,9 @@ function validate_data($data, $schema, $field = 'root') {
 								$isFixed = true;
 							}
 							$arrayResult[] = $elemResult['data'];
+						} else {
+							// Flag the dropped element so the parent object uses the filtered array
+							$isFixed = true;
 						}
 						// Note: we do not make the entire result as invalid just because an element in an array is invalid
 					}
