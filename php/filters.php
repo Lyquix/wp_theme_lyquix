@@ -1936,6 +1936,11 @@ function prepare_query($query, $s)
                                 $final_list[] = $location->ID;
                             }
 
+                            // Keep the pre-filtered list (e.g. related locations) when searching by distance
+                            if (!empty($query['post__in'])) {
+                                $final_list = array_values(array_intersect($final_list, $query['post__in']));
+                            }
+
                             if (!empty($final_list)) {
                                 $query['post__in'] = $final_list;
                             } else {
