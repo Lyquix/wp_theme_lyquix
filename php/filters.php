@@ -1946,6 +1946,11 @@ function prepare_query($query, $s)
                             } else {
                                 $query['post__in'] = [0];
                             }
+
+                            // Show the nearest locations first, unless the preset defines its own order
+                            if (empty($query['orderby'])) {
+                                $query['orderby'] = 'post__in';
+                            }
                             break;
                     }
                     break;
